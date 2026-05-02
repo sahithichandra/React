@@ -18,18 +18,22 @@ function Login() {
     <div className="auth-container">
       <div className="auth-box">
      <h2>Login</h2>
-     <input value ={email} 
-     onChange={e => setEmail(e.target.value)} 
-     placeholder="Email"
-     type="email" 
-     required 
-     />
-     <input value ={password} 
-     onChange={e => setPassword(e.target.value)} 
-     placeholder="Password" 
-     type="password" 
-     required 
-     />
+     <form onSubmit={handleSubmit}>
+        <input value ={email} 
+        onChange={e => setEmail(e.target.value)} 
+        placeholder="Email"
+        type="email" 
+        required 
+        />
+        <input value ={password} 
+        onChange={e => setPassword(e.target.value)} 
+        placeholder="Password" 
+        type="password" 
+        required 
+        />
+
+        <button>Submit</button>
+     </form>
 
       </div>
     </div>

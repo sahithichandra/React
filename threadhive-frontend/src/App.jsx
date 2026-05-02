@@ -1,10 +1,13 @@
 import "./App.css"
+import Register from "./pages/Auth/Register.jsx"
+import Login from "./pages/Auth/Login.jsx"
 
 function App() {
 
   return (
     <div className="app-layout">
-     {/* Todo: //Your code  */}
+    <Register />
+    <Login />
     </div>
   );
 }
